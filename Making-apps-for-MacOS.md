@@ -44,3 +44,17 @@ Then activate the python virtual env, `. env_313_x86_64_macos/bin/activate` or `
 ## Build the apps
 
 Please refer to this page <https://github.com/NanoVNA-Saver/nanovna-saver/blob/main/build-macos-app.sh>
+
+Basically you can follow this step, but my shorter version is like this and you don't need to re-install and remove the python VM again and again!
+
+```
+# install required dependencies (pyqt libs must be installed on the system)
+python3 -m pip install pip==24.2 setuptools==75.2.0
+pip install PyInstaller==6.11.0
+
+pyinstaller --onedir -p src -n NanoVNASaver nanovna-saver.py --window --clean  -y -i icon_48x48.icns
+tar -C dist -zcf ./dist/NanoVNASaver.app-`uname -m`.tar.gz  NanoVNASaver.app
+```
+
+Then you will find the app for macOS in folder `./dist/NanoVNASaver.app`
+
