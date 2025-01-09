@@ -65,3 +65,6 @@ Then you will find the app for macOS in folder `./dist/NanoVNASaver.app`
 Switch to different virtual environment for building apps for arm64 and x86_64 macOS.
 ![Xnip2025-01-09_17-17-16](https://github.com/user-attachments/assets/401e1d15-8e30-4f4e-9bc5-298ef64ab706)
 
+Tested on M1 MacBook Pro
+![Xnip2025-01-09_17-39-15](https://github.com/user-attachments/assets/7d725338-a443-4313-a82c-e0f618840f95)
+
