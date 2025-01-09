@@ -16,6 +16,7 @@ Make sure the Python interpreter is ready for multiple architectures
 ```
 
 
+# Building apps
 
 ## For macOS running on X86_64 cpu (Intel)
 **Use bash in macOS** important
@@ -58,3 +59,4 @@ tar -C dist -zcf ./dist/NanoVNASaver.app-`uname -m`.tar.gz  NanoVNASaver.app
 
 Then you will find the app for macOS in folder `./dist/NanoVNASaver.app`
 
+Switch to different virtual environment for building apps for arm64 and x86_64 macOS.
