@@ -10,7 +10,7 @@ It is similar to building for MacOS and Linux. Please study this script [here](h
 Create a virtual environment `python -m venv env_3_nanovna` and activate the virtual environment by `cd env_3_nanovna\Scripts && activate.bat`
 
 #### Install the required packages
-`python -r requirments.txt && pip install pyinstaller`
+`pip install -r requirments.txt && pip install pyinstaller`
 
 #### Test run
 `python nanovna-saver.py`
