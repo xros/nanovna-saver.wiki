@@ -1,3 +1,5 @@
+Recent nanovna-saver project made some changes. Please read the full article to the end.
+----
 Words in short,
 
 I demonstrate that I built apps for macOS using a M1 MacBook Pro running on macOS 15.2
@@ -68,3 +70,46 @@ Switch to different virtual environment for building apps for arm64 and x86_64 m
 Tested on M1 MacBook Pro
 ![Xnip2025-01-09_17-39-15](https://github.com/user-attachments/assets/7d725338-a443-4313-a82c-e0f618840f95)
 
+
+----
+
+updated after 20th Jan 2025
+
+The recent nanovna-saver project changed its Python package mananger from `pip` to `uv`. `uv` will only create its virtual enviroment for 1 time after `uv sync` in folder `.env` which is not okay for building packages for arm64 macOS and x86_64 macOS on 1 Apple Silicon Computer.
+
+So here is the solution. 
+
+# 1-Manually remove the .env enviroment everytime you change architecture
+
+This is not cool. It wastes Internet and wastes hard disk. But it works.
+
+# 2-Manually pre-define the virtual enviroment everytime you change architecture
+
+Based on doc <https://docs.astral.sh/uv/pip/environments/#discovery-of-python-environments> and <https://github.com/NanoVNA-Saver/nanovna-saver/blob/main/docs/DEVELOPMENT.md>
+
+# Building apps
+
+## For macOS running on X86_64 cpu (Intel)
+**Use bash in macOS** important
+
+Get into i386 mode `env /usr/bin/arch -x86_64 /bin/bash --login`
+
+Make a virtual environment `/usr/local/bin/python3 -m venv env_313_x86_64_macos`
+
+## For macOS running on ARM64 cpu (Apple Silicon M chips)
+
+Get into arm64 mode `env /usr/bin/arch -arm64 /bin/bash --login`
+
+Make a virtual environment `/usr/local/bin/python3 -m venv env_313_arm64_macos`
+
+## Activate the Python virtual environment
+
+Then activate the python virtual env, `. env_313_x86_64_macos/bin/activate` or `. env_313_arm64_macos/bin/activate`
+
+## Install uv
+
+`pip install uv`
+
+## Create Python Virtual Environment at different path using uv
+
+TODO
