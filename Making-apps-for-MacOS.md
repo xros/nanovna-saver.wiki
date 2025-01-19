@@ -49,7 +49,7 @@ Please refer to this page <https://github.com/NanoVNA-Saver/nanovna-saver/blob/m
 Basically you can follow this step, but my shorter version is like this and you don't need to re-install and remove the python VM again and again!
 
 ```bash
-# [important] fix the building bugs for bad compatibilities of python codes in nanovna-saver project
+# [important] fix the building bugs
 cd nanovna-saver && touch __init__.py
 
 # install required dependencies (pyqt libs must be installed on the system)
