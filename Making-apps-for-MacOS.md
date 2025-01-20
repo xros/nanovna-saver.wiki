@@ -92,7 +92,7 @@ Based on doc <https://docs.astral.sh/uv/pip/environments/#discovery-of-python-en
 ## For macOS running on X86_64 cpu (Intel)
 **Use bash in macOS** important
 
-Get into i386 mode `env /usr/bin/arch -x86_64 /bin/bash --login`
+Get into x86_64 mode `env /usr/bin/arch -x86_64 /bin/bash --login`
 
 Make a virtual environment `/usr/local/bin/python3 -m venv env_313_x86_64_macos`
 
@@ -112,4 +112,13 @@ Then activate the python virtual env, `. env_313_x86_64_macos/bin/activate` or `
 
 ## Create Python Virtual Environment at different path using uv
 
-TODO
+`uv sync` , then it will create a Python virtual enviroment under folder `.env`
+
+`uv run NanoVNASaver` will run the app from script
+
+Execute `uv run task build-pkg-macos` to get `dist/NanoVNASaver.app*.exe` file.
+
+**changing to another architecture, such as from arm64 to x86_64**
+
+- Delete the virtual enviroment at path `.env` manually then get into x86_64 mode as above
+- Re-do the process above
