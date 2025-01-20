@@ -7,7 +7,7 @@ Added support for Vector Network Analyzer
 - VNA: NanoVNA-F V2
 
 Added support for Spectrum Analyzer
-- SA: TinySA Ultra+ ZS-407, TinySA Ultra ZS-406, TinySA Ultra ZS-405, TinySA
+- SA: TinySA Ultra+ ZS-407, TinySA Ultra+ ZS-406, TinySA Ultra ZS-405, TinySA
 
 Tested on systems
 - macOS 15.2 on M1 MacBook Pro
