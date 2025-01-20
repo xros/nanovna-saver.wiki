@@ -29,3 +29,6 @@ Tested on MacOS 15.2 (M1 MacBook Pro) with NanoVNA-F V3
 
 Tested on Windows 10 with NanoVNA-F V3
 ![401020761-9b4e954a-7cb3-4ea6-973c-6785201fde28](https://github.com/user-attachments/assets/4d36a46f-26c7-49b9-8dfc-b978311ded19)
+
+Live View (Screen Viewing on PC/Mac using this nanovna-saver app)
+![Xnip2025-01-20_14-30-22](https://github.com/user-attachments/assets/811d5e4e-81a8-4c19-93fa-1e61ec00e90b)
