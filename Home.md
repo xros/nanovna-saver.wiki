@@ -1,9 +1,18 @@
 Welcome to the nanovna-saver wiki!
 
-Maintained by [Songhua Liu](https://github.com/xros)
+Maintained by [Songhua Liu](https://github.com/xros) @xros
 
+Added support for Vector Network Analyzer
 - VNA: NanoVNA-F V3
-- System: M1 MacBook Pro, Windows 10 X86_64
+- VNA: NanoVNA-F V2
+
+Added support for Spectrum Analyzer
+- SA: TinySA Ultra+ ZS-407, TinySA Ultra ZS-406, TinySA Ultra ZS-405, TinySA
+
+Tested on systems
+- macOS 15.2 on M1 MacBook Pro
+- Windows 10 X86_64
+- Windows 11 X86_64
 
 For making the app for different platforms:
 
@@ -11,7 +20,7 @@ MacOS: <https://github.com/xros/nanovna-saver/wiki/Making-apps-for-MacOS>
 
 Windows: <https://github.com/xros/nanovna-saver/wiki/Making-apps-for-Windows>
 
-Download the pre-compiled app from here: <https://github.com/xros/nanovna-saver/releases/tag/v0.6.8>
+Download the pre-compiled app from here: <https://github.com/xros/nanovna-saver/releases>
 
 
 Tested on MacOS 15.2 (M1 MacBook Pro) with NanoVNA-F V3
