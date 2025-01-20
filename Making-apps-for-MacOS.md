@@ -83,9 +83,7 @@ So here is the solution.
 
 This is not cool. It wastes Internet and wastes hard disk. But it works.
 
-# 2-Manually pre-define the virtual enviroment everytime you change architecture
-
-Based on doc <https://docs.astral.sh/uv/pip/environments/#discovery-of-python-environments> and <https://github.com/NanoVNA-Saver/nanovna-saver/blob/main/docs/DEVELOPMENT.md>
+Based on doc <https://github.com/NanoVNA-Saver/nanovna-saver/blob/main/docs/DEVELOPMENT.md>
 
 # Building apps
 
@@ -118,7 +116,11 @@ Then activate the python virtual env, `. env_313_x86_64_macos/bin/activate` or `
 
 Execute `uv run task build-pkg-macos` to get `dist/NanoVNASaver.app*.exe` file.
 
-**changing to another architecture, such as from arm64 to x86_64**
+### **Changing to another architecture, such as from arm64 to x86_64**
 
 - Delete the virtual enviroment at path `.env` manually then get into x86_64 mode as above
 - Re-do the process above
+
+# 2-Manually pre-define the virtual enviroment everytime you change architecture
+
+Based on the doc:  <https://docs.astral.sh/uv/pip/environments/#discovery-of-python-environments>  and the issue here <https://github.com/astral-sh/uv/issues/7778#issuecomment-2564379234> , said from `uv` project **there's not a way to define multiple persistent environments.** 
